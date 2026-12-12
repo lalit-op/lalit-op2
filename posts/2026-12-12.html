@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>US Market Report - December 12, 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --bg: #020617;
+    --card: #0f172a;
+    --border: #1e293b;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'Inter', sans-serif;
+    background: radial-gradient(circle at top left, #1e3a8a33, transparent 40%),
+                radial-gradient(circle at top right, #06b6d433, transparent 40%),
+                var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+.container { max-width: 1200px; margin: auto; padding: 30px; }
+.header {
+    text-align: center;
+    padding: 40px;
+    border-radius: 24px;
+    margin-bottom: 25px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.08);
+}
+.badge {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: #0ea5e920;
+    border: 1px solid #38bdf830;
+    color: #38bdf8;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+.header h1 {
+    font-size: 48px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #38bdf8, #22c55e, #facc15);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1.2;
+}
+.tagline { font-size: 18px; color: #38bdf8; margin-top: 10px; }
+.toolbar { display: flex; justify-content: flex-end; margin-bottom: 20px; }
+.copy-btn {
+    background: linear-gradient(135deg, #2563eb, #06b6d4);
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 14px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.copy-btn:hover { transform: translateY(-2px); }
+.card {
+    background: rgba(15,23,42,0.85);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 24px;
+    overflow: hidden;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.45);
+}
+.card-top {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.dots { display: flex; gap: 8px; }
+.dot { width: 14px; height: 14px; border-radius: 50%; }
+.red { background: #ff5f57; }
+.yellow { background: #ffbd2e; }
+.green { background: #28c840; }
+.file-name { margin-left: 15px; color: #94a3b8; font-size: 14px; }
+pre {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    padding: 30px;
+    line-height: 1.8;
+    font-size: 16px;
+    color: #e2e8f0;
+    font-family: 'Inter', sans-serif;
+}
+.footer { text-align: center; margin-top: 30px; color: #64748b; font-size: 14px; padding-bottom: 20px; }
+.toast {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #22c55e;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+    display: none;
+}
+@media (max-width: 768px) {
+    .container { padding: 15px; }
+    .header { padding: 25px 15px; }
+    .header h1 { font-size: 32px; }
+    .tagline { font-size: 15px; }
+    .toolbar { justify-content: center; }
+    .copy-btn { width: 100%; padding: 16px; }
+    .card { border-radius: 16px; }
+    .file-name { margin-left: 10px; font-size: 12px; }
+    pre { padding: 20px 15px; font-size: 15px; }
+    .toast { left: 50%; right: auto; transform: translateX(-50%); width: 90%; text-align: center; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div class="badge">🚀 AI Generated US Market Report</div>
+        <h1>US Market AI</h1>
+        <p class="tagline">Daily US Stock Market Intelligence</p>
+    </div>
+    <div class="toolbar">
+        <button class="copy-btn" onclick="copyScript()">📋 Copy Full Script</button>
+    </div>
+    <div class="card">
+        <div class="card-top">
+            <div class="dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+            </div>
+            <div class="file-name">US Daily Market Analysis</div>
+        </div>
+        <pre id="script">🇺🇸 US MARKET AI
+📅 December 12, 2026
+📊 Content Type: VIDEO
+
+# YOUTUBE METADATA &amp; PACKAGING
+
+**SEO YouTube Title:**  
+Nasdaq Surges 1% as Meta &amp; Broadcom Explode Higher! Dow Drops, Fed Rate Fears &amp; Market Analysis | Dec 12, 2026
+
+**Thumbnail Text:**  
+TECH SURGE! 🚀 | META &amp; BROADCOM RALLY | DOW SLIPS 🔴
+
+**YouTube Description:**  
+Welcome back to Market Pulse! In today’s video for December 12, 2026, we break down a massive session of divergence on Wall Street. The Nasdaq Composite charged ahead by over 1%, boosted by stellar gains in Meta Platforms and Broadcom, while the S&amp;P 500 edged into positive territory. However, the Dow Jones Industrial Average and Russell 2000 small-cap index closed lower as economic headwinds and hawkish Federal Reserve rhetoric weighed on traditional sectors. 
+
+We’ll cover:
+- Detailed breakdown of all major US indices (S&amp;P 500, Nasdaq, Dow Jones, Russell 2000, VIX)
+- Mega-cap and Magnificent Seven stock performance, including Meta&#x27;s +5.85% move and Broadcom&#x27;s +8.72% rally
+- Major corporate developments including Principal Financial&#x27;s cyber incident, OpenAI&#x27;s GPT-6.3 Astra release, and Eli Lilly&#x27;s latest clinical trial wins
+- Macroeconomic updates: Senate averts a government shutdown, jobless claims fall to mid-May lows, and Fed officials voice growing inflation concerns ahead of critical CPI data
+
+Subscribe for daily, institutional-grade market breakdown and financial updates!
+
+*Disclaimer: This video is for educational and informational purposes only and does not constitute financial, investment, or legal advice.*
+
+**20 Hashtags:**  
+#StockMarket #FinanceNews #Investing #Nasdaq #SP500 #DowJones #Russell2000 #VIX #Meta #Broadcom #Nvidia #FederalReserve #Inflation #WallStreet #StockMarketNews #Economy #TechStocks #MarketAnalysis #DayTrading #FinancialMarkets
+
+**Pinned Comment:**  
+📌 **What’s your take on today’s market action?** Are you buying this tech rally in mega-caps like Meta and Broadcom, or are you staying cautious given the hawkish Fed comments and ongoing cybersecurity risks? Let us know your strategy in the comments below! Don&#x27;t forget to like and subscribe for daily market updates! 👇
+
+---
+
+# CHAPTER TIMESTAMPS
+- **00:00** - Opening Hook &amp; Market Overview
+- **01:15** - Overall US Market Summary
+- **02:30** - S&amp;P 500 Technical &amp; Index Breakdown
+- **03:45** - Nasdaq Composite Analysis
+- **05:00** - Dow Jones Industrial Average Update
+- **06:15** - Russell 2000 &amp; Small-Cap Performance
+- **07:15** - VIX Volatility Index &amp; Risk Sentiment
+- **08:15** - Biggest US Stock Movers of the Day
+- **09:45** - Magnificent Seven &amp; Mega-Cap Tech Analysis
+- **11:30** - Top Financial Headlines &amp; Geopolitical News
+- **13:00** - Key Market Themes: Cybersecurity &amp; AI Innovation
+- **14:30** - Federal Reserve Policy &amp; Economic Data Breakdown
+- **16:00** - Corporate Earnings &amp; Strategic Developments
+- **17:15** - Core Drivers: Why the Market Moved Today
+- **18:30** - What Investors Are Watching Next
+- **19:30** - Tomorrow&#x27;s Potential Market Catalysts
+- **20:30** - Conclusion &amp; Official Financial Disclaimer
+
+---
+
+# SCRIPT
+
+### 1. POWERFUL OPENING HOOK
+**[ANCHOR ON CAMERA]**
+
+Hello everyone, and welcome back to the channel. I’m your host, and today is Saturday, December 12th, 2026. 
+
+If you were watching Wall Street today, you witnessed a classic tale of two markets. Technology stocks staged a dramatic power surge, lifting the Nasdaq Composite over one percent higher, powered by massive rallies in semiconductor giants and social media heavyweights. Meta Platforms shot up nearly six percent, while Broadcom posted a staggering gain of almost nine percent in a single session!
+
+Yet beneath the surface of this tech-led optimism, the broader market painted a far more cautious picture. The Dow Jones Industrial Average slid into negative territory, small caps dropped, and mounting concerns over stubborn inflation, hawkish Federal Reserve commentary, and widespread corporate cybersecurity disruptions left investors navigating a complex backdrop. Meanwhile, Capitol Hill managed to avert a midnight government shutdown with hours to spare, and international headlines delivered mixed signals on global trade and geopolitical stability.
+
+Whether you&#x27;re holding high-growth tech, tracking dividend-paying blue chips, or keeping cash on the sidelines, today&#x27;s price action offered critical clues about where market momentum is headed next. We have a packed show for you, so let’s dive straight into the numbers!
+
+---
+
+### 2. OVERALL US MARKET SUMMARY
+**[GRAPHIC: SUMMARY OF CLOSING INDICES]**
+
+Taking a high-level view of today’s closing bell, Wall Street delivered a sharply split session. Capital flowed aggressively into mega-cap technology and artificial intelligence plays, while industrial, financial, and small-cap names faced steady selling pressure.
+
+The S&amp;P 500 managed to eke out a modest green finish, closing up 19.60 points, or 0.28%, to settle at 7,066.17. The tech-heavy Nasdaq Composite was the undisputed star performer of the day, surging 253.62 points—a robust gain of 1.09%—to close at 23,587.96. 
+
+On the flip side, legacy blue-chip stocks lagged significantly. The Dow Jones Industrial Average fell by 154.71 points, dropping 0.31% to close at 48,993.88. Small-cap stocks also struggled to find buyers, as the Russell 2000 Index declined by 6.87 points, or 0.26%, closing at 2,646.16. 
+
+Interestingly, despite the divergence across major benchmarks, market volatility cooled off considerably. The Cboe Volatility Index, or VIX, plunged by 2.98 points—a massive drop of 11.36%—to settle at 23.25. This plunge in the VIX suggests that while traders rotated out of economically sensitive sectors, short-term panic subsided, aided by news that Congress avoided a government shutdown.
+
+---
+
+### 3. S&amp;P 500 ANALYSIS
+**[GRAPHIC: S&amp;P 500 CHART]**
+
+Let&#x27;s break down the benchmark S&amp;P 500. Closing at 7,066.17, the index added nearly 20 points today, continuing its campaign above the psychologically historic 7,000 level. 
+
+However, today&#x27;s 0.28% advance was heavily concentrated. The S&amp;P 500 was essentially lifted on the shoulders of its heavy-weight tech constituents. Broadcom and Meta Platforms provided the vast majority of the positive index point contribution. Without the outsized performance of these major tech names, the S&amp;P 500 likely would have joined the Dow in negative territory.
+
+From a structural standpoint, market breadth within the S&amp;P 500 was notably weak. While tech, communication services, and select consumer names held firm, traditional value sectors like financials and industrials dragged on the index. Wall Street is currently grappling with mixed macro signals: strong labor market data on one side, but rising unit labor costs and persistent hawkish tone from the Central Bank on the other. For now, the S&amp;P 500 remains grounded above 7,000, but index-level stability masks significant underlying sector churn.
+
+---
+
+### 4. NASDAQ ANALYSIS
+**[GRAPHIC: NASDAQ COMPOSITE CHART]**
+
+Turning over to the Nasdaq Composite, tech bulls clearly dominated today&#x27;s narrative. The index surged by 253.62 points to close at 23,587.96, marking a 1.09% gain. 
+
+The primary engine behind this tech rally was a renewed appetite for AI infrastructure and semiconductor leaders. Investors poured back into chipmakers and enterprise tech following recent sell-offs. Key momentum drivers included Broadcom&#x27;s massive single-day surge of 8.72% and Meta’s impressive 5.85% jump. NVIDIA also assisted the upside momentum, climbing 1.56% to close at $127.53, while Amazon chipped in with a 1.00% gain to reach $252.39.
+
+We also saw structural developments within the tech ecosystem today. Anthropic is set to join the Nasdaq 100 index in its annual reshuffle, replacing CoreWeave. This shift highlights how quickly the competitive landscape is evolving among artificial intelligence pioneers, providing further fundamental catalysts for the tech-heavy benchmark.
+
+---
+
+### 5. DOW JONES ANALYSIS
+**[GRAPHIC: DOW JONES CHART]**
+
+In contrast to the Nasdaq&#x27;s celebration, the Dow Jones Industrial Average suffered a pullback today. The 30-stock blue-chip index slipped 154.71 points, or 0.31%, to close at 48,993.88, surrendering the key 49,000 threshold.
+
+The weakness in the Dow was driven by broader macroeconomic anxieties surrounding interest rates and corporate operational risks. Financial stocks within the index faced headwinds following major news of a severe cybersecurity incident at Principal Financial, which triggered ripple-effect warnings across major corporate partners like American Express. 
+
+Furthermore, industrial and legacy manufacturing names felt the squeeze as labor productivity data showed a fourth-quarter slowdown accompanied by accelerating unit labor costs. When wage costs rise while output slows, profit margins take a hit—and that reality hit several Dow components right in the balance sheet today.
+
+---
+
+### 6. RUSSELL 2000 ANALYSIS
+**[GRAPHIC: RUSSELL 2000 CHART]**
+
+Looking at small-cap equities, the Russell 2000 Index also traded on the back foot. The index dropped 6.87 points, representing a 0.26% loss, to finish the session at 2,646.16.
+
+Small-cap companies are notoriously sensitive to borrowing costs and domestic economic health. With Federal Reserve officials signaling today that interest rates may need to remain elevated—or even rise further—due to persistent inflation worries, small-cap debt financing remains a primary concern for market participants.
+
+Additionally, tight consumer credit conditions and surging consumer credit overall indicate that the end-consumer may be feeling the pinch, limiting the growth runway for domestic-focused small businesses. Until the interest rate outlook gains clearer dovish traction, small-caps like those in the Russell 2000 are struggling to keep pace with mega-cap tech powerhouses.
+
+---
+
+### 7. VIX / MARKET VOLATILITY
+**[GRAPHIC: VIX CHART]**
+
+Now, let&#x27;s look at the volatility landscape. The Cboe Volatility Index—the VIX—saw a significant breakdown today, falling 2.98 points, or 11.36%, to close at 23.25.
+
+A VIX level of 23.25 indicates that implied volatility remains slightly elevated compared to multi-year historical averages, but today’s double-digit percentage decline signals a major relief wave across trading desks. 
+
+What drove this drop in market anxiety? First and foremost, the U.S. Senate officially passed a key funding bill late last night, successfully averting a chaotic federal government shutdown with just hours to spare. Removing that immediate fiscal gridlock provided instant relief to options traders. Furthermore, reports regarding potential temporary diplomatic cool-downs overseas helped strip out tail-risk hedges that had been priced into the options market earlier in the week.
+
+---
+
+### 8. BIGGEST US STOCK MOVERS
+**[GRAPHIC: TODAY&#x27;S TOP GAINERS AND LOSERS]**
+
+Let&#x27;s zoom into today’s biggest individual stock movers across the market.
+
+On the upside, **Broadcom (AVGO)** was an absolute monster today, surging 8.72%—or $28.14 per share—to close at $350.80. The chip and enterprise software titan saw heavy institutional buying as demand for custom AI hardware continues to outstrip expectations.
+
+**Meta Platforms (META)** also posted an incredible session, jumping 5.85%, or $38.00, to close at $687.34. Meta&#x27;s rally capped off an exceptionally strong week, as investors increasingly applaud the company’s massive monetization strategy around its AI models and digital advertising ecosystem.
+
+On the downside, **Principal Financial Group** tumbled sharply after Wall Street digested news of a major cyber incident that locked thousands of employees out of their 401(k) retirement plans. The disruption spread anxiety through the financial sector, leading corporate clients like American Express and McCormick to warn of ongoing operational fallout.
+
+In the restaurant space, **Wingstop** saw its shares slide by 12% after the company delivered a quarterly profit report that missed Wall Street estimates, highlighting margin pressure from elevated food and labor inputs.
+
+Meanwhile, **Lululemon Athletica** announced a major strategic pivot, stating it will officially exit the footwear category altogether following declining sales performance in that segment.
+
+---
+
+### 9. MAGNIFICENT SEVEN / MEGA-CAP STOCKS
+**[GRAPHIC: MEGA-CAP TECH PERFORMANCE SUMMARY]**
+
+Let&#x27;s review the full performance across the mega-cap tech spectrum and the Magnificent Seven. Performance today was visibly divided between hardware/AI winners and mega-caps facing short-term headwinds:
+
+*   **Meta Platforms (META):** Up 5.85% (+$38.00) to $687.34, leading mega-cap gains.
+*   **Broadcom (AVGO):** Up 8.72% (+$28.14) to $350.80.
+*   **NVIDIA (NVDA):** Up 1.56% (+$1.96) to $127.53. Nvidia released a late quarterly SEC filing that effectively removed worst-case operational scenarios for investors, though Chief Executive Jensen Huang faces continued congressional scrutiny regarding supply chain allocations and foreign chip export policies.
+*   **Amazon (AMZN):** Up 1.00% (+$2.50) to $252.39. Amazon announced a record-breaking Thanksgiving holiday week, reporting its highest sales figures and total items sold in company history.
+*   **Tesla (TSLA):** Up 0.37% (+$1.30) to $349.17, holding steady as competition in the EV space ramps up.
+*   **Microsoft (MSFT):** Down 0.38% (-$1.69) to $439.91.
+*   **Apple (AAPL):** Down 0.81% (-$2.78) to $338.65.
+*   **Alphabet (GOOGL):** Down 1.15% (-$3.13) to $268.85.
+
+Overall, the mega-cap space demonstrated tremendous internal rotation, with capital consolidating into high-momentum names like Meta and Broadcom while trimming exposure to Alphabet, Apple, and Microsoft.
+
+---
+
+### 10. MAJOR FINANCIAL HEADLINES
+**[GRAPHIC: TOP HEADLINES]**
+
+Turning to today&#x27;s major financial headlines, macro policy and international events dominated the news cycle:
+
+First, on Capitol Hill, the U.S. Senate passed a crucial government funding bill, averting a federal shutdown with only hours remaining before the deadline. This legislative resolution provided immediate relief to risk assets.
+
+In geopolitical news, former President Donald Trump stated publicly that Russian President Vladimir Putin has agreed to a temporary &quot;Holiday Ceasefire&quot; in the ongoing war on Ukraine. This comes shortly after financial futures and bond yields experienced volatility following reports that Moscow had updated its official nuclear doctrine. 
+
+In corporate streaming and sports media, **Netflix** scored a landmark victory by officially outbidding rivals Amazon, Fox, and Univision to secure exclusive U.S. media rights for the 2030 and 2034 FIFA World Cups. Analysts are scrutinizing the price tag, but the deal underscores Netflix’s aggressive expansion into live sports programming.
+
+In media acquisitions, **The New York Times** announced an agreement to acquire the popular social movie review platform **Letterboxd**, expanding its digital media footprint.
+
+And in retail tech, **Amazon** announced a major media deal, signing top digital content creator Kai Cenat to an exclusive multiyear agreement spanning Twitch and Prime Video platforms.
+
+---
+
+### 11. SECTOR OR MARKET THEMES MENTIONED IN NEWS
+**[GRAPHIC: MARKET THEMES - CYBERSECURITY &amp; AI]**
+
+Two dominant themes swept through Wall Street headlines today: **Cybersecurity Risks** and **Next-Generation AI Developments**.
+
+On the cybersecurity front, vulnerabilities are causing real financial damage. The severe cyber outage at Principal Financial not only locked millions out of their 401(k) accounts, but triggered public warnings from American Express and McCormick regarding partner disruptions. Adding to anxiety, cybersecurity researchers revealed a major border security flaw that exposed sensitive passport data of prominent figures, including OpenAI&#x27;s Sam Altman and Microsoft co-founder Bill Gates. Gates publicly warned today that as AI proliferates, high-level cyberattacks will likely occur on a weekly basis, echoing statements from President-elect Trump’s cyber director nominee Kirsten Davies, who warned that current cyber threat levels are the highest in human history.
+
+Simultaneously, the AI arms race continues to accelerate. **OpenAI** unveiled its latest model, **GPT-6.3 Astra**, attempting to regain competitive momentum after a lukewarm market reception to its prior iteration and intense pressure from rival Anthropic. Meanwhile, enterprise integration is deepening, with **Rivian** detailing new vehicle integrations using Anthropic’s Claude AI, alongside advanced Tesla-like autonomous driving tech.
+
+---
+
+### 12. FEDERAL RESERVE / ECONOMIC DEVELOPMENTS
+**[GRAPHIC: FED &amp; ECONOMIC DATA]**
+
+Turning to the economy and the Federal Reserve, investors digested a complex batch of data points today.
+
+On the labor front, weekly initial jobless claims fell to their lowest level since mid-May, signaling that overall worker layoffs remain remarkably low. However, structural labor productivity presents a challenge: official fourth-quarter reports indicate that U.S. economic productivity slowed down while unit labor costs accelerated. Rising labor costs paired with slowing productivity creates sticky underlying inflationary pressure.
+
+Adding fuel to the macro debate, U.S. consumer credit growth surged higher in December, pointing to sustained consumer spending, albeit increasingly backed by debt. 
+
+This economic backdrop is keeping Federal Reserve officials on high alert. Chicago Fed President Charles Goolsbee expressed explicit concern today that inflation trends may be &quot;getting worse.&quot; Concurrently, Fed Governor Christopher Waller pressed the case for additional interest rate hikes if price stability isn&#x27;t restored. Following the Fed&#x27;s recent rate hike, all eyes across Wall Street have turned directly to the upcoming Consumer Price Index (CPI) report to determine if monetary policy will remain aggressively restrictive.
+
+Meanwhile, in the fixed income market, the 10-year Treasury yield continued its rapid December decline as bond investors swung between relief over averting a government shutdown and fear of persistent inflation.
+
+---
+
+### 13. EARNINGS OR CORPORATE DEVELOPMENTS
+**[GRAPHIC: CORPORATE NEWS &amp; PHARMA]**
+
+Beyond the tech space, several major earnings and corporate headlines moved market cap today:
+
+In healthcare, **Eli Lilly** achieved a major regulatory win as the FDA approved its new oral pill, **Foundayo**, for Type 2 diabetes management, expanding its footprint beyond obesity treatments. Furthermore, Eli Lilly revealed late-stage clinical trial results showing its next-generation obesity drug became the first compound to defeat its own blockbuster drug Zepbound in direct, head-to-head weight loss trials.
+
+In automotive, **General Motors** unveiled its brand-new, fully electric Cadillac Vistiq, featuring a 300-mile range. GM CEO Mary Barra also addressed leadership rumors, downplaying any immediate retirement plans. Meanwhile, **Nissan** announced a $1.4 billion investment into its U.S. manufacturing plants to produce new hybrid SUVs and trucks.
+
+In fintech, **Affirm** scored a massive regulatory victory, obtaining official FDIC approval to establish its own bank, even as interest rates remain elevated.
+
+In telecommunications, **Charter Communications** announced a definitive buyout agreement for **Liberty Broadband** under updated terms above its previous acquisition proposal.
+
+And in consumer goods, **Beyond** announced an agreement to acquire the rights to the **Buy Buy Baby** brand, effectively reuniting it with Bed Bath &amp; Beyond under one operational roof.
+
+---
+
+### 14. WHY THE MARKET MOVED
+**[GRAPHIC: MARKET DRIVERS SUMMARY]**
+
+So, putting all the pieces together—why did the market move the way it did today?
+
+First, **Sector Rotation:** Money actively migrated out of broad industrial, consumer, and financial equities into mega-cap AI leaders. Investors used the recent pullback in tech to accumulate high-margin leaders like Meta and Broadcom, driving the Nasdaq up over 1%.
+
+Second, **Fiscal Relief vs. Hawkish Fed Policy:** The Senate&#x27;s late-night passage of the federal funding bill removed immediate government shutdown risk, driving a sharp collapse in the VIX volatility index (-11.36%). However, hawkish remarks from Fed officials Goolsbee and Waller capped upside gains for the Dow and small-caps.
+
+Third, **Geopolitical Headlines:** Market anxiety was initially stoked by news regarding updated Russian nuclear policy, but sentiment recovered after reports surfaced of a potential holiday ceasefire agreement, easing emergency tail-risk hedging.
+
+Fourth, **Operational Cybersecurity Risks:** Disruption stemming from Principal Financial&#x27;s cyber incident cast a dark shadow over the financial sector, dragging down non-tech benchmarks.
+
+---
+
+### 15. WHAT INVESTORS ARE WATCHING NEXT
+**[GRAPHIC: WHAT TO WATCH NEXT]**
+
+As we head into the weekend, institutional investors and retail traders are focusing on several key developments:
+
+1.  **The Upcoming CPI Inflation Report:** With Fed officials Goolsbee and Waller signaling elevated rate concerns, the next CPI release is officially the most critical data point for Wall Street.
+2.  **Cybersecurity Resolution:** Markets will be monitoring how quickly Principal Financial and its corporate partners like American Express recover from 401(k) system disruptions, and whether legislative oversight on corporate cyber defenses intensifies.
+3.  **Tech Architecture Adoption:** Wall Street will closely track enterprise adoption of OpenAI’s newly launched GPT-6.3 Astra against Anthropic’s growing market share in both corporate software and indices like the Nasdaq 100.
+4.  **Treasury Yield Trajectory:** Investors are watching whether the fast-falling 10-year Treasury yield stabilizes or signals broader macroeconomic slowdown concerns heading into year-end.
+
+---
+
+### 16. TOMORROW&#x27;S POTENTIAL CATALYSTS
+**[GRAPHIC: UPCOMING CATALYSTS]**
+
+Looking ahead to next week&#x27;s trading catalysts, mark your calendars for the following events:
+
+*   **Macro Economic Releases:** Key updates on consumer inflation expectations, updated retail sales data, and monthly inflation trends via the CPI release.
+*   **Federal Reserve Speakers:** Further public appearances from Federal Reserve district presidents following today&#x27;s hawkish comments from Waller and Goolsbee.
+*   **Congressional Trade &amp; Defense Policy:** Tracking the progress of chip export control legislation and foreign vehicle restriction bills currently moving through the U.S. House of Representatives.
+*   **Geopolitical Updates:** Monitoring diplomatic developments surrounding the reported holiday ceasefire in Eastern Europe.
+
+---
+
+### 17. CONCLUSION &amp; FINANCIAL DISCLAIMER
+**[ANCHOR ON CAMERA]**
+
+That wraps up today’s comprehensive market update for Saturday, December 12th, 2026! 
+
+Tech stocks showed incredible resilience today, driven by massive moves in Meta and Broadcom, but broad market divergence and hawkish Fed tones mean investors must stay sharp, disciplined, and focused on risk management.
+
+If you found this market analysis helpful, please hit that **Like** button, subscribe to the channel, and turn on notifications so you never miss a daily breakdown. Drop a comment down below to share your portfolio strategy heading into next week!
+
+**[FULL SCREEN DISCLAIMER GRAPHIC]**
+
+*FINANCIAL DISCLAIMER: The content provided in this video is for educational, informational, and entertainment purposes only. I am a financial market analyst, not your personal financial advisor. Nothing stated in this video should be construed as personalized investment, legal, tax, or financial advice. Trading stocks, options, futures, and foreign currencies involves substantial risk of loss and is not suitable for every investor. Always perform your own due diligence and consult with a licensed financial professional before making any investment decisions. Stock data and news headlines referenced reflect conditions as of December 12, 2026.*
+
+Thank you so much for watching, stay safe out there, and I’ll see you in the next video!
+</pre>
+    </div>
+    <div class="footer">
+        US Market AI | Daily US Stock Market Reports | Powered by Gemini
+    </div>
+</div>
+<div id="toast" class="toast">Script Copied Successfully ✅</div>
+<script>
+function copyScript() {
+    const text = document.getElementById("script").innerText;
+    navigator.clipboard.writeText(text).then(() => {
+        const toast = document.getElementById("toast");
+        toast.style.display = "block";
+        setTimeout(() => { toast.style.display = "none"; }, 2500);
+    }).catch(err => {
+        console.error("Failed to copy script text:", err);
+    });
+}
+</script>
+</body>
+</html>
